@@ -1,0 +1,26 @@
+{
+  "users": [
+    {
+      "id": 1700000000000,
+      "email": "test@email.com",
+      "password": "hashed"
+    },
+    {
+      "id": 1770204762542,
+      "email": "saturdayliot@gmail.com",
+      "password": "$2b$10$amgOR3UXcpvLSdZlIgLDN.WZTAwAdT6ITG2hdrAthBfC5Aoxx/vwS"
+    }
+  ],
+  "measurements": [
+    {
+      "id": 1700000001111,
+      "userId": 1700000000000,
+      "name": "John Doe",
+      "chest": "96",
+      "waist": "80",
+      "hips": "98",
+      "length": "110",
+      "createdAt": "2026-02-03T12:00:00.000Z"
+    }
+  ]
+}
